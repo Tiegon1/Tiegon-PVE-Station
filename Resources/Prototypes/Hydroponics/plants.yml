@@ -1464,7 +1464,7 @@
         min: 1
         max: 2
         potencyDivisor: 50
-      Bicaridine:
+      Probital:
         min: 1
         max: 20
         potencyDivisor: 5
@@ -1497,7 +1497,7 @@
         min: 1
         max: 2
         potencyDivisor: 50
-      Bicaridine:
+      Libital:
         min: 1
         max: 20
         potencyDivisor: 5
@@ -1529,7 +1529,7 @@
         min: 1
         max: 10
         potencyDivisor: 10
-      Dermaline:
+      Aiuri:
         min: 1
         max: 10
         potencyDivisor: 10
@@ -1595,11 +1595,11 @@
         min: 1
         max: 2
         potencyDivisor: 10
-      Bicaridine:
+      Libital:
         min: 1
         max: 5
         potencyDivisor: 20
-      Kelotane:
+      Aiuri:
         min: 1
         max: 5
         potencyDivisor: 20

@@ -222,11 +222,13 @@
       amount: 2
     - id: PillCanisterTricordrazine
       amount: 2
-    - id: PillCanisterKelotane
+    - id: PillCanisterGranibitulari
       amount: 2
-    - id: PillCanisterBicaridine
+    - id: PillCanisterLenturi
       amount: 2
-    - id: PillCanisterDylovene
+    - id: PillCanisterProbital
+      amount: 2
+    - id: PillCanisterMultiver
     - id: PillCanisterCharcoal
     - id: PillCanisterDexalin
     - id: PillCanisterPotassiumIodide

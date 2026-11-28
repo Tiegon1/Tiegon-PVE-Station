@@ -35,10 +35,11 @@
           state: firstaid
     - type: RandomSpawner
       rarePrototypes:
-        - PillCanisterDermaline
-        - PillCanisterDylovene
-        - PillCanisterBicaridine
-        - PillCanisterKelotane
+        - PillCanisterAiuri
+        - PillCanisterLenturi
+        - PillCanisterMultiver
+        - PillCanisterLibital
+        - PillCanisterProbital
         - PillCanisterDexalin
         - HandheldHealthAnalyzer
         - ClothingHandsGlovesLatex
@@ -56,6 +57,7 @@
         - PillCanisterTricordrazine
         - PillCanisterCharcoal
         - PillCanisterHyronalin
+        - PillCanisterGranibitulari
         - PillCanisterIron
         - Bloodpack
         - MedkitFilled

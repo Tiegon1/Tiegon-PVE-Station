@@ -51581,7 +51581,7 @@ entities:
     - type: Transform
       parent: 3564
       pos: 32.5,-65.5
-- proto: PillCanisterBicaridine
+- proto: PillCanisterLibital
   entities:
   - uid: 7453
     components:
@@ -51622,7 +51622,7 @@ entities:
     - type: Transform
       parent: 3564
       pos: 29.5,-16.5
-- proto: PillCanisterDermaline
+- proto: PillCanisterAiuri
   entities:
   - uid: 7329
     components:

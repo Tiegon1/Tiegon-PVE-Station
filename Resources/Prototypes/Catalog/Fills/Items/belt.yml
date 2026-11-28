@@ -112,13 +112,14 @@
         - id: Gauze
         # Reagents reflect the bottles in CoreMedicineReagentBottleTable
         - id: ChemistryBottleSaline
-        - id: ChemistryBottleBicaridine
+        - id: ChemistryBottleLibital
         - id: ChemistryBottleDexalin
-        - id: ChemistryBottleDylovene
+        - id: ChemistryBottleMultiver
         - id: ChemistryBottleHyronalin
-        - id: ChemistryBottleKelotane
+        - id: ChemistryBottleAiuri
         - id: ChemistryBottleEpinephrine # A power item for medical players that feels thematic and worth stealing
         - id: PillCanisterTricordrazine
+        - id: PillCanisterGranibitulari
 
 - type: entity
   parent: ClothingBeltMedicalEMT

@@ -37,30 +37,30 @@
 
 - type: entity
   parent: Jug
-  id: JugPyraDerma
-  suffix: pyra & derma
+  id: JugPyrAiuri
+  suffix: pyra & aiuri
   components:
   - type: Label
-    localizedLabel: reagent-name-pyrazine-dermaline
+    localizedLabel: reagent-name-pyrazine-aiuri
   - type: Solution
     solution:
       reagents:
       - ReagentId: Pyrazine
         Quantity: 60
-      - ReagentId: Dermaline
+      - ReagentId: Aiuri
         Quantity: 180
 
 - type: entity
   parent: Jug
   id: JugDexPlusSaline
-  suffix: dex+ & saline
+  suffix: dex & saline
   components:
   - type: Label
     localizedLabel: reagent-name-dexalin-plus-saline
   - type: Solution
     solution:
       reagents:
-      - ReagentId: DexalinPlus
+      - ReagentId: Dexalin
         Quantity: 120
       - ReagentId: Saline
         Quantity: 120
@@ -442,16 +442,30 @@
 
 - type: entity
   parent: Jug
-  suffix: bicaridine
-  id: JugBicaridine
+  suffix: Libital
+  id: JugLibital
   categories: [ HideSpawnMenu ]
   components:
   - type: Label
-    localizedLabel: reagent-name-bicaridine
+    localizedLabel: reagent-name-libital
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Bicaridine
+      - ReagentId: Libital
+        Quantity: 240
+        
+- type: entity
+  parent: Jug
+  suffix: Probital
+  id: JugProbital
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-probital
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Probital
         Quantity: 240
 
 - type: entity
@@ -470,30 +484,44 @@
 
 - type: entity
   parent: Jug
-  suffix: dermaline
-  id: JugDermaline
+  suffix: Aiuri
+  id: JugAiuri
   categories: [ HideSpawnMenu ]
   components:
   - type: Label
-    localizedLabel: reagent-name-dermaline
+    localizedLabel: reagent-name-aiuri
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Dermaline
+      - ReagentId: Aiuri
         Quantity: 240
 
 - type: entity
   parent: Jug
-  suffix: dylovene
-  id: JugDylovene
+  suffix: Lenturi
+  id: JugLenturi
   categories: [ HideSpawnMenu ]
   components:
   - type: Label
-    localizedLabel: reagent-name-dylovene
+    localizedLabel: reagent-name-lenturi
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Dylovene
+      - ReagentId: Lenturi
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: Multiver
+  id: JugMultiver
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-multiver
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Multiver
         Quantity: 240
 
 - type: entity
@@ -540,14 +568,183 @@
 
 - type: entity
   parent: Jug
-  suffix: dexalin plus
-  id: JugDexalinPlus
+  suffix: dexalin
+  id: JugDexalin
   categories: [ HideSpawnMenu ]
   components:
   - type: Label
-    localizedLabel: reagent-name-dexalin-plus
+    localizedLabel: reagent-name-dexalin
   - type: Solution
     solution:
       reagents:
-      - ReagentId: DexalinPlus
+      - ReagentId: Dexalin
         Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: granibitulari
+  id: JugGranibitulari
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-granibitulari
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Granibitulari
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: pentetic accid
+  id: JugPenteticAcid
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-penteticacid
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: PenteticAcid
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: oxandrolone
+  id: JugOxandrolone
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-oxandrolone
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Oxandrolone
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: salbutamol
+  id: JugSalbutamol
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-salbutamol
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Salbutamol
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: convermol
+  id: JugConvermol
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-convermol
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Convermol
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: hypothium
+  id: JugHypothium
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-hypothium
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Hypothium
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: pyroxadon
+  id: JugPyroxadone
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-pyroxadone
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Pyroxadone
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: ardthyrnkole
+  id: JugArdthyrnkole
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-ardthyrnkole
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Ardthrynkole
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: natusixadone
+  id: JugNatusixadone
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-natusixadone
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Natusixadone
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: sievertadone
+  id: JugSievertadone
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-sievertadone
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Sievertadone
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: mutadone
+  id: JugMutadone
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-mutadone
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Mutadone
+        Quantity: 240
+
+- type: entity
+  parent: Jug
+  suffix: praxanol
+  id: JugPraxanol
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Label
+    localizedLabel: reagent-name-praxanol
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Praxanol
+        Quantity: 240
+

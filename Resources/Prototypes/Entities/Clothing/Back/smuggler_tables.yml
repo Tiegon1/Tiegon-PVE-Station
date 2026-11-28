@@ -523,8 +523,10 @@
       weight: 10
     - id: SyringeAmbuzol
     - id: SyringeHyronalin
-    - id: SyringeDermaline
-    - id: SyringeBicaridine
+    - id: SyringeAiuri
+    - id: SyringeLenturi
+    - id: SyringeLibital
+    - id: SyringeProbital
     - id: SyringeTranexamicAcid
     - id: SyringeInaprovaline
     - id: SyringeEphedrine

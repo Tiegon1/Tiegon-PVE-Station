@@ -118,7 +118,7 @@
         Quantity: 10
 
 - type: entity
-  id: CigaretteDylovene
+  id: CigaretteMultiver
   parent: SoakedCigarette
   name: Urinal Cake Dissolver
   components:
@@ -127,11 +127,11 @@
       reagents:
         - ReagentId: Nicotine
           Quantity: 10
-        - ReagentId: Dylovene
+        - ReagentId: Multiver
           Quantity: 10
 
 - type: entity
-  id: CigaretteDermaline
+  id: CigaretteAiuri
   parent: SoakedCigarette
   name: Aloe Peanut Butter Medley
   components:
@@ -140,7 +140,7 @@
       reagents:
         - ReagentId: Nicotine
           Quantity: 10
-        - ReagentId: Dermaline
+        - ReagentId: Aiuri
           Quantity: 10
 
 - type: entity
@@ -170,7 +170,7 @@
           Quantity: 10
 
 - type: entity
-  id: CigaretteBicaridine
+  id: CigaretteLibital
   parent: SoakedCigarette
   name: Wet Dog Enhanced Cigarette
   components:
@@ -179,7 +179,7 @@
       reagents:
         - ReagentId: Nicotine
           Quantity: 10
-        - ReagentId: Bicaridine
+        - ReagentId: Libital
           Quantity: 10
 
 - type: entity

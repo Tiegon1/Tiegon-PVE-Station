@@ -53,10 +53,10 @@
       methods: [ Touch ]
       effects:
       - !type:AddReagentToSolution
-        reagent: Dylovene
+        reagent: Multiver
         solution: drink
         strengthModifier: 1
-    - reagents: [ Dylovene ]
+    - reagents: [ Multiver ]
       methods: [ Touch ]
       effects:
       - !type:AddReagentToSolution

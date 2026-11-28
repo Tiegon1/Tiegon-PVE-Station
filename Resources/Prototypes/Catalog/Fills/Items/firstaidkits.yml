@@ -11,6 +11,7 @@
         - id: Ointment
         - id: Gauze
         - id: PillCanisterTricordrazine
+        - id: PillCanisterGranibitulari
       # see https://github.com/tgstation/blob/master/code/game/objects/items/storage/firstaid.dm for example contents
 
 - type: entity
@@ -24,8 +25,8 @@
         children:
         - id: Ointment
           amount: 2
-        - id: PillCanisterKelotane
-        - id: PillCanisterDermaline
+        - id: PillCanisterLenturi
+        - id: PillCanisterAiuri
 
 - type: entity
   id: MedkitBruteFilled
@@ -38,6 +39,7 @@
         children:
         - id: Brutepack
         - id: Gauze
+        - id: Bloodpack
         - id: PillCanisterIron
         - id: PillCanisterCopper
 
@@ -53,7 +55,7 @@
         - id: SyringeIpecac
         - id: SyringeEthylredoxrazine
         - id: AntiPoisonMedipen
-        - id: PillCanisterDylovene
+        - id: PillCanisterMultiver
         - id: PillCanisterCharcoal
 
 - type: entity
@@ -70,6 +72,7 @@
         - id: EmergencyMedipen
         - id: SyringeInaprovaline
         - id: PillCanisterDexalin
+        - id: SyringeConvermol
 
 - type: entity
   id: MedkitRadiationFilled

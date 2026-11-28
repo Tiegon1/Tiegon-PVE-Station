@@ -1,0 +1,176 @@
+# SPDX-FileCopyrightText: 2024 Tadeo <td12233a@gmail.com>
+# SPDX-FileCopyrightText: 2025 AverageMoron <mcperson51@gmail.com>
+# SPDX-FileCopyrightText: 2025 Fenn <162015305+TooSillyFennec@users.noreply.github.com>
+# SPDX-FileCopyrightText: 2025 Terkala <appleorange64@gmail.com>
+# SPDX-FileCopyrightText: 2025 Xcybitt <197952719+Xcybitt@users.noreply.github.com>
+# SPDX-FileCopyrightText: 2025 corresp0nd <46357632+corresp0nd@users.noreply.github.com>
+# SPDX-FileCopyrightText: 2025 taydeo <td12233a@gmail.com>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later OR MIT
+
+
+# add "group: Exotic" to put new exotic chemicals in the guidebook's tab
+# For new chems: Exotic should only be strong gimmick / strong inverted chems / parts of said chems.
+
+- type: reagent
+  id: ExoticReagent
+  name: reagent-name-exotic
+  group: Exotic
+  desc: reagent-desc-exotic
+  physicalDesc: reagent-physical-desc-exotic-smelling
+  flavor: nothing
+  color: "#d111fc"
+
+- type: reagent
+  id: Stasicillin
+  name: reagent-name-stasicillin
+  group: Exotic
+  desc: reagent-desc-stasicillin
+  physicalDesc: reagent-physical-desc-crystalline
+  flavor: medicine
+  color: "#5c11fc"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2
+      effects:
+      - !type:EvenHealthChange
+        conditions:
+          - !type:ReagentCondition
+           reagent: Stasicillin
+           min: 11
+        damage:
+          Airloss: -6
+      - !type:EvenHealthChange
+        conditions:
+          - !type:ReagentCondition
+           reagent: Stasicillin
+           min: 11
+        damage:
+          Toxin: -4
+      - !type:EvenHealthChange
+        conditions:
+          - !type:ReagentCondition
+           reagent: Stasicillin
+           min: 11
+        damage:
+          Brute: -4.5
+      - !type:EvenHealthChange
+        conditions:
+          - !type:ReagentCondition
+           reagent: Stasicillin
+           min: 11
+        damage:
+          Burn: -6
+      - !type:GenericStatusEffect
+        conditions:
+        - !type:ReagentCondition
+          reagent: Stasicillin
+          min: 11
+        key: ForcedSleep
+        component: ForcedSleeping
+        refresh: false
+        type: Add
+
+- type: reagent
+  id: Negacordrazine
+  name: reagent-name-negacordrazine
+  group: Exotic
+  desc: reagent-desc-negacordrazine
+  physicalDesc: reagent-physical-desc-translucent
+  flavor: medicine
+  color: "#d34b26"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2
+      effects:
+      - !type:HealthChange
+        conditions:
+        - !type:MobStateCondition
+        mobstate: Critical
+        damage:
+          Airloss: -2
+      - !type:HealthChange
+        conditions:
+        - !type:MobStateCondition
+        mobstate: Critical
+        damage:
+          Brute: -1.2
+      - !type:HealthChange
+        conditions:
+        - !type:MobStateCondition
+        mobstate: Critical
+        damage:
+          Burn: -1.6
+      - !type:HealthChange
+        conditions:
+        - !type:MobStateCondition
+        mobstate: Critical
+        damage:
+          Toxin: -2
+
+- type: reagent
+  id: StabilisedStimulants
+  name: reagent-name-stabilisedstimulants
+  group: Exotic
+  desc: reagent-desc-stabilisedstimulants
+  physicalDesc: reagent-physical-desc-opaque
+  flavor: bitter
+  color: "#e1e1e1"
+  metabolisms:
+    Narcotic:
+      metabolismRate: 0.2
+      effects:
+      - !type:MovementSpeedModifier
+        walkSpeedModifier: 1.35
+        sprintSpeedModifier: 1.35
+      - !type:GenericStatusEffect
+        key: Stun
+        time: 3
+        type: Remove
+      - !type:GenericStatusEffect
+        key: KnockedDown
+        time: 3
+        type: Remove
+      - !type:GenericStatusEffect
+        conditions:
+        - !type:ReagentCondition
+          reagent: Haloperidol
+          max: 0.01
+        key: Drowsiness
+        time: 10
+        type: Remove
+      - !type:GenericStatusEffect # goob edit
+        key: Adrenaline
+        component: IgnoreSlowOnDamage
+        time: 5
+
+- type: reagent
+  id: Revivopine
+  name: reagent-name-revivopine
+  group: Exotic
+  desc: reagent-desc-revivopine
+  physicalDesc: reagent-physical-desc-exhilarating
+  flavor: medicine
+  color: "#04ea9a"
+  worksOnTheDead: true
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 2.0
+      effects:
+      - !type:EvenHealthChange
+        conditions:
+        - !type:MobStateCondition
+          mobstate: Critical
+        damage:
+          Brute: -6
+          Burn: -6
+      - !type:EvenHealthChange
+        conditions:
+        - !type:MobStateCondition
+          mobstate: Dead
+        damage:
+          Brute: -6
+          Burn: -6
+      - !type:EvenHealthChange
+        damage:
+          Airloss: -10

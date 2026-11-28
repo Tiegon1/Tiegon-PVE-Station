@@ -118,11 +118,11 @@
     allowedStates:
     - Alive
     damage:
-      types:
+      types:       
         Heat: -0.14
-        Blunt: -0.05
-        Piercing: -0.05
-        Slash: -0.05
+        Blunt: -0.1
+        Piercing: -0.1
+        Slash: -0.1
   - type: DamageVisuals
     damageOverlayGroups:
       Brute:

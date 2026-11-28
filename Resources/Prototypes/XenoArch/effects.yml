@@ -1510,7 +1510,7 @@
 # Funky changes start. Breaking chems into individual effects
 - type: entity
   parent: BaseXenoArtifactEffect
-  id: XenoArtifactFoamDermaline
+  id: XenoArtifactFoamAiuri
   description: Creates wave of foam #Funky Edit add more mystery to sci
   components:
   - type: XenoArtifactNode
@@ -1521,7 +1521,22 @@
   - type: XAEFoam
     replaceDescription: true
     reagents:
-    - Dermaline
+    - Aiuri
+
+- type: entity
+  parent: BaseXenoArtifactEffect
+  id: XenoArtifactFoamLenturi
+  description: Creates wave of foam #Funky Edit add more mystery to sci
+  components:
+  - type: XenoArtifactNode
+    maxDurability: 7
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 5
+  - type: XAEFoam
+    replaceDescription: true
+    reagents:
+    - Lenturi
 
 - type: entity
   id: XenoArtifactFoamArithrazine
@@ -1539,7 +1554,7 @@
     - Arithrazine
 
 - type: entity
-  id: XenoArtifactFoamBicaridine
+  id: XenoArtifactFoamLibital
   parent: BaseXenoArtifactEffect
   description: Creates wave of foam #Funky Edit add more mystery to sci
   components:
@@ -1551,7 +1566,22 @@
   - type: XAEFoam
     replaceDescription: true
     reagents:
-    - Bicaridine
+    - Libital
+
+- type: entity
+  id: XenoArtifactFoamProbital
+  parent: BaseXenoArtifactEffect
+  description: Creates wave of foam #Funky Edit add more mystery to sci
+  components:
+  - type: XenoArtifactNode
+    maxDurability: 7
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 5
+  - type: XAEFoam
+    replaceDescription: true
+    reagents:
+    - Probital
 
 - type: entity
   id: XenoArtifactFoamInaprovaline
@@ -1567,21 +1597,6 @@
     replaceDescription: true
     reagents:
     - Inaprovaline
-
-- type: entity
-  id: XenoArtifactFoamKelotane
-  parent: BaseXenoArtifactEffect
-  description: Creates wave of foam #Funky Edit add more mystery to sci
-  components:
-  - type: XenoArtifactNode
-    maxDurability: 7
-    maxDurabilityCanDecreaseBy:
-      min: 0
-      max: 5
-  - type: XAEFoam
-    replaceDescription: true
-    reagents:
-    - Kelotane
 
 - type: entity
   id: XenoArtifactFoamDexalin
@@ -1747,7 +1762,7 @@
 
 - type: entity
   parent: BaseXenoArtifactEffect
-  id: XenoArtifactPuddleDermaline
+  id: XenoArtifactPuddleAiuri
   description: Spontaneous inorganic creation #Funky Edit add more mystery to sci
   components:
   - type: XAECreatePuddle
@@ -1759,7 +1774,23 @@
       maxVol: 300
       canReact: false
     possibleChemicals:
-    - Dermaline
+    - Aiuri
+
+- type: entity
+  parent: BaseXenoArtifactEffect
+  id: XenoArtifactPuddleLenturi
+  description: Spontaneous inorganic creation #Funky Edit add more mystery to sci
+  components:
+  - type: XAECreatePuddle
+    chemAmount:
+      min: 1
+      max: 3
+    replaceDescription: true
+    chemicalSolution:
+      maxVol: 300
+      canReact: false
+    possibleChemicals:
+    - Lenturi
 
 - type: entity
   id: XenoArtifactPuddleArithrazine
@@ -1778,7 +1809,7 @@
     - Arithrazine
 
 - type: entity
-  id: XenoArtifactPuddleBicaridine
+  id: XenoArtifactPuddleLibital
   parent: BaseXenoArtifactEffect
   description: Spontaneous inorganic creation #Funky Edit add more mystery to sci
   components:
@@ -1791,7 +1822,23 @@
       maxVol: 300
       canReact: false
     possibleChemicals:
-    - Bicaridine
+    - Libital
+
+- type: entity
+  id: XenoArtifactPuddleProbital
+  parent: BaseXenoArtifactEffect
+  description: Spontaneous inorganic creation #Funky Edit add more mystery to sci
+  components:
+  - type: XAECreatePuddle
+    chemAmount:
+      min: 1
+      max: 3
+    replaceDescription: true
+    chemicalSolution:
+      maxVol: 300
+      canReact: false
+    possibleChemicals:
+    - Probital
 
 - type: entity
   id: XenoArtifactPuddleInaprovaline
@@ -1808,22 +1855,6 @@
       canReact: false
     possibleChemicals:
     - Inaprovaline
-
-- type: entity
-  id: XenoArtifactPuddleKelotane
-  parent: BaseXenoArtifactEffect
-  description: Spontaneous inorganic creation #Funky Edit add more mystery to sci
-  components:
-  - type: XAECreatePuddle
-    chemAmount:
-      min: 1
-      max: 3
-    replaceDescription: true
-    chemicalSolution:
-      maxVol: 300
-      canReact: false
-    possibleChemicals:
-    - Kelotane
 
 - type: entity
   id: XenoArtifactPuddleDexalin

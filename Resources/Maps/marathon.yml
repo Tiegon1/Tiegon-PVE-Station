@@ -112370,14 +112370,14 @@ entities:
     - type: Transform
       parent: 30
       pos: -31.76365,-0.4914775
-- proto: PillCanisterBicaridine
+- proto: PillCanisterLibital
   entities:
   - uid: 9854
     components:
     - type: Transform
       parent: 30
       pos: -37.141556,-14.263344
-- proto: PillCanisterDermaline
+- proto: PillCanisterAiuri
   entities:
   - uid: 9852
     components:
