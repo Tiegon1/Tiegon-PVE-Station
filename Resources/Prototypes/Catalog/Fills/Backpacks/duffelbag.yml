@@ -44,7 +44,7 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: JugBicaridine
+        - id: JugLibital
         - id: JugPunctTranex
         - id: JugPyraDerma
         - id: JugDexPlusSaline

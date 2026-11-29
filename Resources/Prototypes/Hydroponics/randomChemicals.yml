@@ -26,15 +26,17 @@
   - quantity: 5 # Medical chems
     weight: 2
     reagents:
-    - Bicaridine
-    - Dermaline
+    - Libital
+    - Probital
+    - Aiuri
+    - Lenturi
     - Ephedrine
     - Tricordrazine
     - Saline
     - Cryoxadone
     - DoctorsDelight
     - Hyronalin
-    - Dylovene
+    - Multiver
   - quantity: 10 # Intermediary
     weight: 2
     reagents:
@@ -112,7 +114,7 @@
     weight: 1
     reagents:
     - SpaceDrugs
-    - Kelotane
+    - Aloe
     - Inaprovaline
     - Lipozine
     - JuiceThatMakesYouWeh

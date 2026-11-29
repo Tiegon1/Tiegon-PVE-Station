@@ -472,7 +472,7 @@
       reagents:
       - ReagentId: Nutriment
         Quantity: 20
-      - ReagentId: Bicaridine #keeping it somewhat consistent with the meat itself
+      - ReagentId: Probital #keeping it somewhat consistent with the meat itself
         Quantity: 20
       - ReagentId: Vitamin
         Quantity: 10

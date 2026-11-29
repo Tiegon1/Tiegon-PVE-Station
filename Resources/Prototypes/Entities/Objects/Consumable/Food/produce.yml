@@ -1508,7 +1508,7 @@
       reagents:
       - ReagentId: Aloe
         Quantity: 10
-      - ReagentId: Dermaline
+      - ReagentId: Aiuri
         Quantity: 10
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/aloe.rsi
@@ -1544,7 +1544,7 @@
       reagents:
       - ReagentId: Nutriment
         Quantity: 5
-      - ReagentId: Bicaridine
+      - ReagentId: Probital
         Quantity: 10
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/poppy.rsi
@@ -1574,7 +1574,7 @@
       reagents:
       - ReagentId: Nutriment
         Quantity: 5
-      - ReagentId: Bicaridine
+      - ReagentId: Probital
         Quantity: 10
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/lily.rsi
@@ -1636,9 +1636,9 @@
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Bicaridine
+      - ReagentId: Libital
         Quantity: 5
-      - ReagentId: Kelotane
+      - ReagentId: Aiuri
         Quantity: 5
       - ReagentId: Nutriment
         Quantity: 3

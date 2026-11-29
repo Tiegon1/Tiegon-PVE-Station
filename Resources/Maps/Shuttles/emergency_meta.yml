@@ -5330,7 +5330,7 @@ entities:
           occludes: True
     - type: Physics
       canCollide: False
-- proto: PillCanisterDylovene
+- proto: PillCanisterMultiver
   entities:
   - uid: 92
     components:
@@ -5603,7 +5603,7 @@ entities:
       parent: 543
     - type: Physics
       canCollide: False
-- proto: PillDylovene
+- proto: PillMultiver
   entities:
   - uid: 93
     components:

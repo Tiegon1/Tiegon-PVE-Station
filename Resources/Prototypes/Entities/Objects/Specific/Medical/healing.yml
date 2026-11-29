@@ -435,34 +435,66 @@
 
 - type: entity
   name: pill
-  suffix: Dylovene 20u
+  suffix: Granibitulari 20u
   parent: Pill
-  id: PillDylovene
+  id: PillGranibitulari
+  components:
+  - type: Pill
+    pillType: 15
+  - type: Sprite
+    state: pill9
+  - type: Label
+    localizedLabel: pill-label-granibitulari-20u
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Granibitulari
+        Quantity: 20
+
+- type: entity
+  name: pill canister
+  parent: PillCanister
+  id: PillCanisterGranibitulari
+  suffix: Granibitulari 20u, 7
+  components:
+  - type: Label
+    localizedLabel: pill-label-granibitulari-20u
+  - type: EntityTableContainerFill
+    containers:
+      storagebase:
+        id: PillGranibitulari
+        amount: 7
+
+- type: entity
+  name: pill
+  suffix: Multiver 20u
+  parent: Pill
+  id: PillMultiver
   components:
   - type: Pill
     pillType: 9
   - type: Sprite
     state: pill10
   - type: Label
-    localizedLabel: pill-label-dylovene-20u
+    localizedLabel: pill-label-multiver-20u
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Dylovene
+      - ReagentId: Multiver
         Quantity: 20
 
 - type: entity
   name: pill canister
   parent: PillCanister
-  id: PillCanisterDylovene
-  suffix: Dylovene 20u, 5
+  id: PillCanisterMultiver
+  suffix: Multiver 20u, 5
   components:
   - type: Label
-    localizedLabel: pill-label-dylovene-20u
+    localizedLabel: pill-label-multiver-20u
   - type: EntityTableContainerFill
     containers:
       storagebase:
-        id: PillDylovene
+        id: PillMultiver
         amount: 5
 
 - type: entity
@@ -595,66 +627,66 @@
 
 - type: entity
   name: pill
-  suffix: Kelotane 20u
+  suffix: Lenturi 20u
   parent: Pill
-  id: PillKelotane
+  id: PillLenturi
   components:
   - type: Pill
     pillType: 3
   - type: Sprite
     state: pill4
   - type: Label
-    localizedLabel: pill-label-kelotane-20u
+    localizedLabel: pill-label-lenturi-20u
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Kelotane
+      - ReagentId: Lenturi
         Quantity: 20
 
 - type: entity
   name: pill canister
   parent: PillCanister
-  id: PillCanisterKelotane
-  suffix: Kelotane 20u, 5
+  id: PillCanisterLenturi
+  suffix: Lenturi 20u, 5
   components:
   - type: Label
-    localizedLabel: pill-label-kelotane-20u
+    localizedLabel: pill-label-lenturi-20u
   - type: EntityTableContainerFill
     containers:
       storagebase:
-        id: PillKelotane
+        id: PillLenturi
         amount: 5
 
 - type: entity
   name: pill
-  suffix: Dermaline 20u
+  suffix: Aiuri 20u
   parent: Pill
-  id: PillDermaline
+  id: PillAiuri
   components:
   - type: Pill
     pillType: 7
   - type: Sprite
     state: pill8
   - type: Label
-    localizedLabel: pill-label-dermaline-20u
+    localizedLabel: pill-label-aiuri-20u
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Dermaline
+      - ReagentId: Aiuri
         Quantity: 20
 
 - type: entity
   name: pill canister
   parent: PillCanister
-  id: PillCanisterDermaline
-  suffix: Dermaline 20u, 5
+  id: PillCanisterAiuri
+  suffix: Aiuri 20u, 5
   components:
   - type: Label
-    localizedLabel: pill-label-dermaline-20u
+    localizedLabel: pill-label-aiuri-20u
   - type: EntityTableContainerFill
     containers:
       storagebase:
-        id: PillDermaline
+        id: PillAiuri
         amount: 5
 
 - type: entity
@@ -716,34 +748,66 @@
 
 - type: entity
   name: pill
-  suffix: Bicaridine 20u
+  suffix: Libital 20u
   parent: Pill
-  id: PillBicaridine
+  id: PillLibital
   components:
   - type: Pill
     pillType: 4
   - type: Sprite
     state: pill5
   - type: Label
-    localizedLabel: pill-label-bicaridine-20u
+    localizedLabel: pill-label-libital-20u
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Bicaridine
+      - ReagentId: Libital
         Quantity: 20
 
 - type: entity
   name: pill canister
   parent: PillCanister
-  id: PillCanisterBicaridine
-  suffix: Bicaridine 20u, 5
+  id: PillCanisterLibital
+  suffix: Libital 20u, 5
   components:
   - type: Label
-    localizedLabel: pill-label-bicaridine-20u
+    localizedLabel: pill-label-libital-20u
   - type: EntityTableContainerFill
     containers:
       storagebase:
-        id: PillBicaridine
+        id: PillLibital
+        amount: 5
+
+- type: entity
+  name: pill
+  suffix: Probital 20u
+  parent: Pill
+  id: PillProbital
+  components:
+  - type: Pill
+    pillType: 4
+  - type: Sprite
+    state: pill5
+  - type: Label
+    localizedLabel: pill-label-probital-20u
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Probital
+        Quantity: 20
+
+- type: entity
+  name: pill canister
+  parent: PillCanister
+  id: PillCanisterProbital
+  suffix: Probital 20u, 5
+  components:
+  - type: Label
+    localizedLabel: pill-label-probital-20u
+  - type: EntityTableContainerFill
+    containers:
+      storagebase:
+        id: PillProbital
         amount: 5
 
 - type: entity
@@ -826,7 +890,7 @@
         children:
         - id: PillDexalin
           amount: 1, 6
-        - id: PillDylovene
+        - id: PillMultiver
           amount: 1, 6
         - id: PillHyronalin
           amount: 1, 6
@@ -836,13 +900,13 @@
           amount: 1, 6
         - id: PillCopper
           amount: 1, 6
-        - id: PillKelotane
+        - id: PillLenturi
           amount: 1, 6
-        - id: PillDermaline
+        - id: PillAiuri
           amount: 1, 6
         - id: PillTricordrazine
           amount: 1, 6
-        - id: PillBicaridine
+        - id: PillLibital
           amount: 1, 6
         - id: PillCharcoal
           amount: 1, 6
@@ -881,6 +945,19 @@
         Quantity: 15
 
 - type: entity
+  suffix: convermol
+  parent: PrefilledSyringe
+  id: SyringeConvermol
+  components:
+  - type: Label
+    localizedLabel: reagent-name-convermol
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Convermol
+        Quantity: 15
+
+- type: entity
   suffix: tranexamic acid
   parent: PrefilledSyringe
   id: SyringeTranexamicAcid
@@ -894,29 +971,42 @@
         Quantity: 15
 
 - type: entity
-  suffix: bicaridine
+  suffix: Libital
   parent: PrefilledSyringe
-  id: SyringeBicaridine
+  id: SyringeLibital
   components:
   - type: Label
-    localizedLabel: reagent-name-bicaridine
+    localizedLabel: reagent-name-libital
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Bicaridine
+      - ReagentId: Libital
         Quantity: 15
 
 - type: entity
-  suffix: dermaline
+  suffix: Probital
   parent: PrefilledSyringe
-  id: SyringeDermaline
+  id: SyringeProbital
   components:
   - type: Label
-    localizedLabel: reagent-name-dermaline
+    localizedLabel: reagent-name-probital
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Dermaline
+      - ReagentId: Probital
+        Quantity: 15
+
+- type: entity
+  suffix: aiuri
+  parent: PrefilledSyringe
+  id: SyringeAiuri
+  components:
+  - type: Label
+    localizedLabel: reagent-name-aiuri
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Aiuri
         Quantity: 15
 
 - type: entity
@@ -1055,15 +1145,16 @@
   id: RandomSafePillTable
   table: !type:GroupSelector
     children:
-    - id: PillBicaridine
+    - id: PillLibital
+    - id: PillProbital
     - id: PillCharcoal
     - id: PillCopper
-    - id: PillDermaline
+    - id: PillAiuri
     - id: PillDexalin
-    - id: PillDylovene
+    - id: PillMultiver
     - id: PillHyronalin
     - id: PillIron
-    - id: PillKelotane
+    - id: PillLenturi
     - id: PillPotassiumIodide
     - id: PillTricordrazine
     - id: StrangePill
@@ -1072,8 +1163,10 @@
   id: RandomSafeSyringeTable
   table: !type:GroupSelector
     children:
-    - id: SyringeBicaridine
-    - id: SyringeDermaline
+    - id: SyringeLibital
+    - id: SyringeProbital
+    - id: SyringeAiuri
+    - id: SyringeLenturi
     - id: SyringeEphedrine
     - id: SyringeEthylredoxrazine
     - id: SyringeHyronalin
