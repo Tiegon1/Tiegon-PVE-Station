@@ -126,6 +126,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
         formatted.AddMarkupOrThrow(message);
         formatted.Pop();
 
+        /* Disable repeat message stacking for now since it is hiding important system messages from the SIS/TR core on the PA
         // Persistence: Chat stacking from RMC14 - pull/7587
         if (_cmChatSystem.TryRepetition(this, Contents, formatted, sender, unwrapped, channel, repeatCheckSender))
         {
@@ -136,7 +137,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
             // also, we can only do this after the message has been parsed which is partly why it happens separately from TryRepetition
             _cmChatSystem.UpdateTextLinkLabel(this, Contents.GetControlOfType<TextLinkLabel>().LastOrDefault(), sender, unwrapped, channel, repeatCheckSender);
             return;
-        }
+        }*/
 
         Contents.AddMessage(formatted, tagsAllowed: null);
         // funky - if there's a new text link label, attach it to the new message in the repeat message queue
