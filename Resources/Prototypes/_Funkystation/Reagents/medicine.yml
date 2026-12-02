@@ -308,7 +308,7 @@
       effects:
       - !type:EvenHealthChange
         damage:
-          Brute: -2.1 #slight nerf to healing because it's always active
+          Brute: -1.6 #slight nerf to healing because it's always active, i think about 2/3rds is balanced for the new evenheal compared to before, because it can focus on less types to always heal all the damage instead of being split
       - !type:HealthChange
         conditions:
         - !type:ReagentCondition
@@ -509,16 +509,16 @@
       effects:
       - !type:EvenHealthChange
         damage: # still less than healium as a gas but a good liquid chem
-          Brute: -4.5
+          Brute: -3
       - !type:EvenHealthChange
         damage:
-          Burn: -4.5
+          Burn: -3
       - !type:EvenHealthChange
         damage:
-          Toxin: -4.5
+          Toxin: -3
       - !type:EvenHealthChange
         damage:
-          Airloss: -6
+          Airloss: -4.5
       - !type:ModifyBleed
         amount: -0.5
 

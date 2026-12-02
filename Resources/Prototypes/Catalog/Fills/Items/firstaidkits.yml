@@ -40,8 +40,8 @@
         - id: Brutepack
         - id: Gauze
         - id: Bloodpack
-        - id: PillCanisterIron
-        - id: PillCanisterCopper
+        - id: PillCanisterLibital
+        - id: PillCanisterProbital
 
 - type: entity
   id: MedkitToxinFilled
