@@ -2,7 +2,8 @@
   id: ChemVendInventory
   startingInventory:
     Jug: 4
-    CMBloodPack: 10 # Funky
+    CMBloodPack: 10 # Funky #aka IVbags
+    MedicalPatchBasic: 10
     JugAluminium: 2
     JugCarbon: 4
     JugChlorine: 1
@@ -32,6 +33,8 @@
   id: ChemVendInventorySyndicate
   startingInventory:
     Jug: 4
+    MedicalPatchRapid: 8
+    MedicalPatchLarge: 6
     JugAluminium: 2
     JugCarbon: 4
     JugChlorine: 1

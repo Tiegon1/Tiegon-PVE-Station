@@ -732,3 +732,14 @@
     whitelist:
       tags:
       - Ring
+
+- type: cargoBounty
+  id: BountyMedicalPatch
+  reward: 4000
+  description: medicalpatch-bounty-desc
+  entries:
+  - name: medicalpatch-bounty-name
+    amount: 5
+    whitelist:
+      tags:
+      - MedicalPatch

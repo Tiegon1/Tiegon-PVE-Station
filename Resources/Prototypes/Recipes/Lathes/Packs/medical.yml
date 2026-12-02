@@ -85,6 +85,14 @@
   - CondenserMachineCircuitBoard
   - HotplateMachineCircuitboard
 
+- type: latheRecipePack
+  id: PatchesStatic
+  recipes:
+  - MedicalPatchBasic
+  - MedicalPatchRapid
+  - MedicalPatchTherapeutic
+  - MedicalPatchLarge
+
 ## Dynamic
 
 # Shared with protolathe
