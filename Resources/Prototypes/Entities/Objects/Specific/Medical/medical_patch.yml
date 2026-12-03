@@ -172,6 +172,7 @@
   - type: Sprite
     state: MakeshiftPatch
   - type: MedicalPatch
+    transferAmount: 2 # Funky
     updateTime: 4 # slower - funky
     singleUse: true
     trashObject: UsedMedicalPatchMakeshift
@@ -182,8 +183,6 @@
 #  - type: Construction
 #    graph: MedicalPatchMakeshift
 #    node: medicalPatchMakeshift
-  - type: MedicalPatch
-    transferAmount: 2 # Funky
 
 - type: latheRecipe
   id: MedicalPatchBasic
