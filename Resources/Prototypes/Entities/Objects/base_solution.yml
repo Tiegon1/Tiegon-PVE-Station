@@ -345,7 +345,7 @@
 
 - type: entity
   parent: Solution
-  id: Solution3840 # I can't think of a better name, fight me
+  id: Solution3840 # I can't think of a better name, fight me # how's SolutionHalfTile, because it's half of SolutionTile
   categories: [ HideSpawnMenu ]
   components:
   - type: Solution

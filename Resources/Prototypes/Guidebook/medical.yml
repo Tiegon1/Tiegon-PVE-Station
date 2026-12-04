@@ -6,6 +6,7 @@
   - MedicalDoctor
   - Chemist
   - Cloning
+  - Medicalpatches
   - Cryogenics
 
 - type: guideEntry
@@ -22,6 +23,11 @@
   id: Cryogenics
   name: guide-entry-cryogenics
   text: "/ServerInfo/Guidebook/Medical/Cryogenics.xml"
+
+- type: guideEntry
+  id: Medicalpatches
+  name: guide-entry-medicalpatches
+  text: "/ServerInfo/Guidebook/Medical/Medicalpatches.xml"
 
 - type: guideEntry
   id: Chemist

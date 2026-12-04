@@ -486,6 +486,7 @@
     - MedicalClothingStatic
     - EmptyMedkitsStatic
     - SurgeryStatic
+    - PatchesStatic
     dynamicPacks:
     - Chemistry
   - type: Machine

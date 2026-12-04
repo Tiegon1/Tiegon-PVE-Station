@@ -223,6 +223,8 @@
       - DiscreteHealthAnalyzer
       - SurgeryTool
       - Dropper
+      - MedicalPatch
+      - AutoinjectorCartridge
       components:
       - Injector
       - Pill

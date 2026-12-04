@@ -939,6 +939,9 @@
   id: Medkit # CargoBounty: BountyMedkitBox. ConstructionGraph: MediBot
 
 - type: Tag
+  id: MedicalPatch #medical patches are back
+
+- type: Tag
   id: MessyDrinkerImmune # Default value in MessyDrinkerComponent. Tagged entity is immune to spills.
 
 - type: Tag

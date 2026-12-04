@@ -87,6 +87,7 @@
         - id: RadAutoInjector
         - id: PillCanisterPotassiumIodide
         - id: PillCanisterHyronalin
+        - id: MedicalPatchPrefilledAntiRad
 
 - type: entity
   id: MedkitAdvancedFilled
