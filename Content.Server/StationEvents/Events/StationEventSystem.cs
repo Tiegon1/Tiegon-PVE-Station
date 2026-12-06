@@ -62,6 +62,12 @@ public abstract partial class StationEventSystem<T> : GameRuleSystem<T> where T 
         // Macrocosm edit start - announcer variation
         SoundSpecifier? soundSpecifier = null; // funky
 
+        if (!canAnnounce)
+        {
+            AdminLogManager.Add(LogType.EventAnnounced, $"Unable to announce since station core is not functional");
+            Sawmill.Info("Unable to announce since station core is not functional");
+        }
+
         if (canAnnounce && stationEvent.StartAudio is { } startAudio && Announcer.TryGetAnnouncerSound(startAudio, out soundSpecifier)) // funky
         {
             if (!paExclusive) // funky
