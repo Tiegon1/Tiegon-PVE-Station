@@ -124,9 +124,11 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
         formatted.AddMarkupOrThrow(message);
         formatted.Pop();
 
+        /* Disable repeat message stacking for now since it is hiding important system messages from the SIS/TR core on the PA
         // Persistence: Chat stacking from RMC14 - pull/7587
         if (_cmChatSystem.TryRepetition(this, Contents, formatted, sender, unwrapped, channel, repeatCheckSender))
             return;
+        }*/
 
         Contents.AddMessage(formatted, tagsAllowed: null);
     }
