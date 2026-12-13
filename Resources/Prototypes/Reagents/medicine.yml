@@ -1577,3 +1577,34 @@
           reagent: Heparin
           min: 15
         amount: 0.25
+
+- type: reagent
+  id: Drakulari
+  name: reagent-name-drakulari
+  group: Medicine
+  desc: reagent-desc-drakulari
+  physicalDesc: reagent-physical-desc-viscous
+  allowedDepartments:
+  - Medical
+  flavour: metallic
+  worksOnTheDead: true
+  color: "#801126"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.05
+      effects:
+      - !type:ModifyBleed 
+         amount: -0.4
+      - !type:EvenHealthChange
+        damage:
+          Brute: -0.2
+      - !type:EvenHealthChange
+        damage:
+          Burn: -0.2
+      - !type:HealthChange
+        damage:
+          types:
+            Asphyxiation: -1.5
+            Bloodloss: -0.5 #this is to stop being downed by bloodloss when on drakulari, treating the symptom but making it worse for when it does wear off
+      - !type:ModifyBloodLevel 
+        amount: -0.75 #characters regen 1u of blood every 3 seconds, so it needs to beat that to actually drain blood
