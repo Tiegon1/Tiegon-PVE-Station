@@ -707,3 +707,15 @@
       amount: 1
   products:
     Hemorrhinol: 2
+
+- type: reaction
+  id: Drakulari
+  reactants:
+    Inaprovaline:
+      amount: 2
+    Iron:
+      amount: 1
+    Hydroxide:
+      amount: 1
+  products:
+    Drakulari: 3
