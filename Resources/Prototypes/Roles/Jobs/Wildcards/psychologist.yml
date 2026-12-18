@@ -9,6 +9,8 @@
   access:
   - Medical
   - Maintenance
+  accessGroups:
+  - AllAccess
   extendedAccess:
   - Chemistry
 

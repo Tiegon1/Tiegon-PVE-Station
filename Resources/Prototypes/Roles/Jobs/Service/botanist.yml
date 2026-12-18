@@ -10,6 +10,8 @@
   - Service
   - Maintenance
   - Hydroponics
+  accessGroups:
+  - AllAccess
   extendedAccess:
   - Kitchen
   - Bar

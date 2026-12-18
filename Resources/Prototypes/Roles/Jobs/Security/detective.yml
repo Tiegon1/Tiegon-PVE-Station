@@ -17,6 +17,8 @@
   - Detective
   - Cryogenics
   - External
+  accessGroups:
+  - AllAccess
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

@@ -13,6 +13,8 @@
   access:
   - Research
   - Maintenance
+  accessGroups:
+  - AllAccess
 
 - type: startingGear
   id: ScientistGear

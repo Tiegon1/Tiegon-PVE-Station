@@ -9,6 +9,8 @@
   access:
   - Chapel
   - Maintenance
+  accessGroups:
+  - AllAccess
   special:
   - !type:AddComponentSpecial
     components:

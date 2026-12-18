@@ -23,6 +23,8 @@
   - Cryogenics
   - GenpopEnter
   - GenpopLeave
+  accessGroups:
+  - AllAccess
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

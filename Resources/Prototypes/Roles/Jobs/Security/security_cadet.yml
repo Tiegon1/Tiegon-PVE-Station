@@ -19,6 +19,8 @@
   - Maintenance
   - External
   - Cryogenics
+  accessGroups:
+  - AllAccess
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

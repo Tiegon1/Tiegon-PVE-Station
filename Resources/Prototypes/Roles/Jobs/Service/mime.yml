@@ -12,6 +12,8 @@
   access:
   - Theatre
   - Maintenance
+  accessGroups:
+  - AllAccess
   special:
   - !type:AddComponentSpecial
     components:

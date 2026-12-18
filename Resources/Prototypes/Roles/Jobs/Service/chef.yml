@@ -14,6 +14,8 @@
   - Service
   - Maintenance
   - Kitchen
+  accessGroups:
+  - AllAccess
   extendedAccess:
   - Hydroponics
   - Bar
