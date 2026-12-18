@@ -17,6 +17,8 @@
   - Maintenance
   - Engineering
   - External
+  accessGroups:
+  - AllAccess
 
 - type: startingGear
   id: TechnicalAssistantGear

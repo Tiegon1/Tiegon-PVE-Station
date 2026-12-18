@@ -25,6 +25,8 @@
   - Atmospherics
   - Brig
   - Cryogenics
+  accessGroups:
+  - AllAccess
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]

@@ -1,6 +1,6 @@
 - type: gameMap
   id: TBagel
-  mapName: 'Bagel Station'
+  mapName: 'T Bagel Station'
   mapPath: /Maps/tbagel.yml
   minPlayers: 35
   maxPlayers: 80
@@ -18,7 +18,7 @@
         - type: StationJobs
           availableJobs: # 60 jobs total w/o latejoins & interns, 77 jobs total w/ latejoins & interns
             #command (7)
-            Captain: [ 1, 1 ]
+            #Captain: [ 1, 1 ]
             HeadOfSecurity: [ 1, 1 ]
             ChiefMedicalOfficer: [ 1, 1 ]
             ChiefEngineer: [ 1, 1 ]
