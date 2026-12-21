@@ -204,17 +204,26 @@
       # Main effects
       - !type:ModifyBleed
         amount: -1.5
-      - !type:EvenHealthChange
+      - !type:HealthChange
         conditions:
         - !type:MobStateCondition
-          mobstate: Critical
+          mobstate: Alive
+        damage: # Doesn't heal poison because if you OD'd I'm not giving you a safety net
+          types:
+            Heat: 0.5
+            Blunt: 0.5
+            Asphyxiation: 2
+      - !type:EvenHealthChange
+#        conditions:
+#        - !type:MobStateCondition
+#          mobstate: Critical
         damage: # Doesn't heal poison because if you OD'd I'm not giving you a safety net
           Burn: -0.5
           Brute: -0.5
       - !type:HealthChange
-        conditions:
-        - !type:MobStateCondition
-          mobstate: Critical
+#        conditions:
+#        - !type:MobStateCondition
+#          mobstate: Critical
         damage:
           types:
             Asphyxiation: -2

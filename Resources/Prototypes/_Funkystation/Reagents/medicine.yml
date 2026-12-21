@@ -106,7 +106,16 @@
       - !type:HealthChange
         conditions:
           - !type:MobStateCondition
-           Mobstate: Critical
+           Mobstate: Alive
+        damage:
+          types:
+            Heat: 0.8
+            Shock: 0.8
+            Cold: 0.8
+      - !type:HealthChange
+#        conditions:
+#          - !type:MobStateCondition
+#           Mobstate: Critical
         damage:
           types:
             Heat: -0.8
@@ -345,10 +354,17 @@
     Bloodstream:
       metabolismRate: 0.2
       effects:
-      - !type:EvenHealthChange
+      - !type:HealthChange
         conditions:
           - !type:MobStateCondition
-            Mobstate: Critical
+            Mobstate: Alive
+        damage:
+          types:
+            Asphyxiation: 5
+      - !type:EvenHealthChange
+#        conditions:
+#          - !type:MobStateCondition
+#            Mobstate: Critical
         damage:
          Airloss: -5
       - !type:EvenHealthChange

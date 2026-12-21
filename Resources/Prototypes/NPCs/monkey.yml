@@ -18,7 +18,7 @@
         targetKey: FlushableTarget
         nearbyEntityTargetKey: DisposalBinTarget
         targetMoveKey: TargetCoordinates
-        mobState: Critical
+        mobState: Critical #unsure if this is broken too
         mobRangeKey: VisionRadius
         whitelist:
           components:

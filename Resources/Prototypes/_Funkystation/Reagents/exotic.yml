@@ -86,25 +86,35 @@
       - !type:HealthChange
         conditions:
         - !type:MobStateCondition
-        mobstate: Critical
+        mobstate: Alive
+        damage:
+          types:
+            Asphyxiation: 2
+            Blunt: 1.2
+            Heat: 1.6
+            Poison: 2
+      - !type:HealthChange
+#        conditions:
+#        - !type:MobStateCondition
+#        mobstate: Critical
         damage:
           Airloss: -2
       - !type:HealthChange
-        conditions:
-        - !type:MobStateCondition
-        mobstate: Critical
+#        conditions:
+#        - !type:MobStateCondition
+#        mobstate: Critical
         damage:
           Brute: -1.2
       - !type:HealthChange
-        conditions:
-        - !type:MobStateCondition
-        mobstate: Critical
+#        conditions:
+#        - !type:MobStateCondition
+#        mobstate: Critical
         damage:
           Burn: -1.6
       - !type:HealthChange
-        conditions:
-        - !type:MobStateCondition
-        mobstate: Critical
+#        conditions:
+#        - !type:MobStateCondition
+#        mobstate: Critical
         damage:
           Toxin: -2
 
@@ -158,9 +168,17 @@
       metabolismRate: 2.0
       effects:
       - !type:EvenHealthChange
-        conditions:
-        - !type:MobStateCondition
-          mobstate: Critical
+#        conditions:
+#        - !type:MobStateCondition
+#          mobstate: Critical
+        damage:
+          types:
+            Blunt: -6
+            Heat: -6
+      - !type:EvenHealthChange
+#        conditions:
+#        - !type:MobStateCondition
+#          mobstate: Critical
         damage:
           Brute: -6
           Burn: -6
