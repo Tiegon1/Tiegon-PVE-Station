@@ -351,22 +351,9 @@
         amount: -5
       - !type:HealthChange
         conditions:
-        - !type:MobStateCondition #the scuffed fix for mobstate Critical being broken because it's split into softcrit and hardcrit but wants one of alive, dead or crit
-          mobstate: Alive
-        - !type:ReagentCondition
-          reagent: Epinephrine
-          max: 20
-        damage:
-          types:
-            Asphyxiation: 2
-            Poison: 0.3
-            Blunt: 0.4 #has to be blunt to not cause bleeding
-            Heat: 0.4
-      - !type:HealthChange
-        conditions:
-#          # they gotta be in crit first
-#        - !type:MobStateCondition
-#          mobstate: Critical
+          # they gotta be in crit first
+        - !type:MobStateCondition
+          mobstate: HardCritical
         - !type:ReagentCondition
           reagent: Epinephrine
           max: 20
@@ -376,9 +363,32 @@
             Poison: -0.3
       - !type:EvenHealthChange
         conditions:
-#          # they gotta be in crit first
-#        - !type:MobStateCondition
-#          mobstate: Critical
+          # they gotta be in crit first
+        - !type:MobStateCondition
+          mobstate: HardCritical
+        - !type:ReagentCondition
+          reagent: Epinephrine
+          max: 20
+        damage:
+          Brute: -0.4
+          Burn: -0.4
+      - !type:HealthChange
+        conditions:
+          # they gotta be in crit first
+        - !type:MobStateCondition
+          mobstate: SoftCritical
+        - !type:ReagentCondition
+          reagent: Epinephrine
+          max: 20
+        damage:
+          types:
+            Asphyxiation: -2
+            Poison: -0.3
+      - !type:EvenHealthChange
+        conditions:
+          # they gotta be in crit first
+        - !type:MobStateCondition
+          mobstate: SoftCritical
         - !type:ReagentCondition
           reagent: Epinephrine
           max: 20
@@ -489,16 +499,17 @@
       effects:
       - !type:HealthChange
         conditions:
+          # they gotta be in crit first
         - !type:MobStateCondition
-          mobstate: Alive
+          mobstate: HardCritical
         damage:
           types:
-            Asphyxiation: 2
+            Asphyxiation: -2
       - !type:HealthChange
-#        conditions:
-#          # they gotta be in crit first
-#        - !type:MobStateCondition
-#          mobstate: Critical
+        conditions:
+          # they gotta be in crit first
+        - !type:MobStateCondition
+          mobstate: SoftCritical
         damage:
           types:
             Asphyxiation: -2
