@@ -86,35 +86,25 @@
       - !type:HealthChange
         conditions:
         - !type:MobStateCondition
-        mobstate: Alive
-        damage:
-          types:
-            Asphyxiation: 2
-            Blunt: 1.2
-            Heat: 1.6
-            Poison: 2
-      - !type:HealthChange
-#        conditions:
-#        - !type:MobStateCondition
-#        mobstate: Critical
+        mobstate: HardCritical  #I chose to not add softcrit because trico is only when very healthy and so the opposite should only be when very hurt. 
         damage:
           Airloss: -2
       - !type:HealthChange
-#        conditions:
-#        - !type:MobStateCondition
-#        mobstate: Critical
+        conditions:
+        - !type:MobStateCondition
+        mobstate: HardCritical
         damage:
           Brute: -1.2
       - !type:HealthChange
-#        conditions:
-#        - !type:MobStateCondition
-#        mobstate: Critical
+        conditions:
+        - !type:MobStateCondition
+        mobstate: HardCritical
         damage:
           Burn: -1.6
       - !type:HealthChange
-#        conditions:
-#        - !type:MobStateCondition
-#        mobstate: Critical
+        conditions:
+        - !type:MobStateCondition
+        mobstate: HardCritical
         damage:
           Toxin: -2
 
@@ -168,20 +158,35 @@
       metabolismRate: 2.0
       effects:
       - !type:EvenHealthChange
-#        conditions:
-#        - !type:MobStateCondition
-#          mobstate: Critical
+        conditions:
+        - !type:MobStateCondition
+          mobstate: HardCritical
         damage:
           types:
             Blunt: -6
             Heat: -6
       - !type:EvenHealthChange
-#        conditions:
-#        - !type:MobStateCondition
-#          mobstate: Critical
+        conditions:
+        - !type:MobStateCondition
+          mobstate: HardCritical
         damage:
           Brute: -6
           Burn: -6
+      - !type:EvenHealthChange
+        conditions:
+        - !type:MobStateCondition
+          mobstate: SoftCritical # halved the healing it soft crit because you're only half in crit
+        damage:
+          types:
+            Blunt: -3
+            Heat: -3
+      - !type:EvenHealthChange
+        conditions:
+        - !type:MobStateCondition
+          mobstate: SoftCritical
+        damage:
+          Brute: -3
+          Burn: -3
       - !type:EvenHealthChange
         conditions:
         - !type:MobStateCondition

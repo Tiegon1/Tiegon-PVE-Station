@@ -214,16 +214,28 @@
             Blunt: 0.5
             Asphyxiation: 2
       - !type:EvenHealthChange
-#        conditions:
-#        - !type:MobStateCondition
-#          mobstate: Critical
+        conditions:
+        - !type:MobStateCondition
+          mobstate: HardCritical
         damage: # Doesn't heal poison because if you OD'd I'm not giving you a safety net
           Burn: -0.5
           Brute: -0.5
       - !type:HealthChange
-#        conditions:
-#        - !type:MobStateCondition
-#          mobstate: Critical
+        conditions:
+        - !type:MobStateCondition
+          mobstate: HardCritical
+        damage:
+          types:
+            Asphyxiation: -2
+        - !type:MobStateCondition
+          mobstate: SoftCritical
+        damage: # Doesn't heal poison because if you OD'd I'm not giving you a safety net
+          Burn: -0.5
+          Brute: -0.5
+      - !type:HealthChange
+        conditions:
+        - !type:MobStateCondition
+          mobstate: SoftCritical
         damage:
           types:
             Asphyxiation: -2
