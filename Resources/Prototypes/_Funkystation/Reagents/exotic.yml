@@ -162,28 +162,12 @@
         - !type:MobStateCondition
           mobstate: HardCritical
         damage:
-          types:
-            Blunt: -6
-            Heat: -6
-      - !type:EvenHealthChange
-        conditions:
-        - !type:MobStateCondition
-          mobstate: HardCritical
-        damage:
           Brute: -6
           Burn: -6
       - !type:EvenHealthChange
         conditions:
         - !type:MobStateCondition
           mobstate: SoftCritical # halved the healing it soft crit because you're only half in crit
-        damage:
-          types:
-            Blunt: -3
-            Heat: -3
-      - !type:EvenHealthChange
-        conditions:
-        - !type:MobStateCondition
-          mobstate: SoftCritical
         damage:
           Brute: -3
           Burn: -3

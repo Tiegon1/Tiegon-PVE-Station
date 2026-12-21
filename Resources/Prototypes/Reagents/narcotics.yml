@@ -227,6 +227,8 @@
         damage:
           types:
             Asphyxiation: -2
+      - !type:HealthChange
+        conditions:
         - !type:MobStateCondition
           mobstate: SoftCritical
         damage: # Doesn't heal poison because if you OD'd I'm not giving you a safety net
