@@ -353,7 +353,7 @@
         conditions:
           # they gotta be in crit first
         - !type:MobStateCondition
-          mobstate: HardCritical
+          mobstate: Critical
         - !type:ReagentCondition
           reagent: Epinephrine
           max: 20
@@ -365,30 +365,7 @@
         conditions:
           # they gotta be in crit first
         - !type:MobStateCondition
-          mobstate: HardCritical
-        - !type:ReagentCondition
-          reagent: Epinephrine
-          max: 20
-        damage:
-          Brute: -0.4
-          Burn: -0.4
-      - !type:HealthChange
-        conditions:
-          # they gotta be in crit first
-        - !type:MobStateCondition
-          mobstate: SoftCritical
-        - !type:ReagentCondition
-          reagent: Epinephrine
-          max: 20
-        damage:
-          types:
-            Asphyxiation: -2
-            Poison: -0.3
-      - !type:EvenHealthChange
-        conditions:
-          # they gotta be in crit first
-        - !type:MobStateCondition
-          mobstate: SoftCritical
+          mobstate: Critical
         - !type:ReagentCondition
           reagent: Epinephrine
           max: 20
@@ -501,15 +478,7 @@
         conditions:
           # they gotta be in crit first
         - !type:MobStateCondition
-          mobstate: HardCritical
-        damage:
-          types:
-            Asphyxiation: -2
-      - !type:HealthChange
-        conditions:
-          # they gotta be in crit first
-        - !type:MobStateCondition
-          mobstate: SoftCritical
+          mobstate: Critical
         damage:
           types:
             Asphyxiation: -2

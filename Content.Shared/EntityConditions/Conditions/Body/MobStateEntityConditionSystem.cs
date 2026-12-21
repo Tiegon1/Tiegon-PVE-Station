@@ -1,5 +1,6 @@
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
+using Robust.Shared.Network.Messages;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared.EntityConditions.Conditions.Body;
@@ -13,6 +14,11 @@ public sealed partial class MobStateEntityConditionSystem : EntityConditionSyste
     protected override void Condition(Entity<MobStateComponent> entity, ref EntityConditionEvent<MobStateCondition> args)
     {
         if (entity.Comp.CurrentState == args.Condition.Mobstate)
+            args.Result = true;
+
+        // For conditions that are mapped explicitly to Critical, make it apply for both hard and soft critical on playable characters since they don't have Critical
+        if (args.Condition.Mobstate == MobState.Critical &&
+                (entity.Comp.CurrentState == MobState.SoftCritical || entity.Comp.CurrentState == MobState.HardCritical))
             args.Result = true;
     }
 }
