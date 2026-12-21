@@ -13,8 +13,8 @@
     ClothingUniformJumpskirtBartender: 2
     ClothingUniformJumpsuitBartenderPurple: 2
     ClothingShoesColorBlack: 2
-    ClothingOuterArmorBasicSlim: 2
-    ClothingOuterVest: 2
+#    ClothingOuterArmorBasicSlim: 2 # Tiegon station PvE gamemode removal
+#    ClothingOuterVest: 2 # Tiegon station PvE gamemode removal
     ClothingBeltBandolier: 2
     ClothingEyesGlassesSunglasses: 2
   contrabandInventory:

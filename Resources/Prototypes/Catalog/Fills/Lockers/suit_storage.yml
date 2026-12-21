@@ -245,7 +245,8 @@
   table: !type:AllSelector
     children:
     - id: OxygenTankFilled
-    - id: ClothingOuterHardsuitSecurity
+#    - id: ClothingOuterHardsuitSecurity
+    - id: ClothingOuterHardsuitEVA
     - id: ClothingMaskBreath
     - id: SuitSealantCanister # Funky
 

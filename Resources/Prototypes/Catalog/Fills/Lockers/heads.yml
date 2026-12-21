@@ -37,7 +37,7 @@
       prob: 0.25
     - id: ClothingBeltSheathFilled
     - id: ClothingHeadsetAltCommand
-    - id: ClothingOuterArmorCaptainCarapace
+#    - id: ClothingOuterArmorCaptainCarapace #commented out for Tiegon station PvE, 
     - id: BoxCaptainCircuitboards
     - id: DoorRemoteCustom
     - id: MedalCase
@@ -70,7 +70,8 @@
   id: FillCaptainHardsuit
   table: !type:AllSelector
     children:
-    - id: ClothingOuterHardsuitCap
+#    - id: ClothingOuterHardsuitCap
+    - id: ClothingOuterHardsuitAncientEVA #Tiegon station replacement, it's vintage
     - id: ClothingMaskGasCaptain
     - id: JetpackCaptainFilled
     - id: OxygenTankFilled
@@ -179,7 +180,8 @@
   table: !type:AllSelector
     children:
     - id: ClothingMaskGasAtmos
-    - id: ClothingOuterHardsuitEngineeringWhite
+#    - id: ClothingOuterHardsuitEngineeringWhite
+    - id: ClothingOuterHardsuitAtmos #tiegon station replacement
     - id: ClothingShoesBootsMagAdv
     - id: JetpackVoidFilled
     - id: OxygenTankFilled
@@ -292,7 +294,8 @@
   table: !type:AllSelector
     children:
     - id: ClothingMaskBreath
-    - id: ClothingOuterHardsuitRd
+#    - id: ClothingOuterHardsuitRd
+    - id: ClothingOuterHardsuitSalvage #tiegon station PvE gamemode replacement, chose salvage because of the high rad resistance
     - id: OxygenTankFilled
     - id: SuitSealantCanister # Funky
 
@@ -327,7 +330,7 @@
   id: LockerFillHeadOfSecurityNoHardsuit # TODO: Make separate prototypes for the Commandant lockers, deprecate this, and revert all changes
   table: !type:AllSelector
     children:
-    - id: WeaponEnergyMagnum
+#    - id: WeaponEnergyMagnum #tiegon station PvE gamemode removal
     - id: BookSpaceLaw
     - id: BoxEncryptionKeySecurity
     - id: CigarGoldCase
@@ -335,7 +338,7 @@
     - id: ClothingBeltSecurityFilled
     #- id: ClothingEyesGlassesSecurity # Funky - Removing HUDs
     - id: ClothingHeadsetAltSecurity
-    - id: ClothingOuterCoatHoSTrench
+#    - id: ClothingOuterCoatHoSTrench #tiegon station PvE gamemode removal
     - id: ClothingShoesBootsJack
     - id: FlashlightSeclite
     - id: DoorRemoteSecurity
@@ -354,7 +357,8 @@
   table: !type:AllSelector
     children:
     - id: ClothingMaskGasSwat
-    - id: ClothingOuterHardsuitSecurityRed
+#    - id: ClothingOuterHardsuitSecurityRed
+    - id: ClothingOuterHardsuitEVA #tiegon station PvE gamemode replacement
     - id: JetpackSecurityFilled
     - id: OxygenTankFilled
     - id: SuitSealantCanister # Funky
@@ -389,7 +393,7 @@
   id: LockerFillVault
   table: !type:AllSelector
     children:
-    - id: WeaponRevolverDeckard
+#    - id: WeaponRevolverDeckard #tiegon station PvE gamemode removal
     - id: JetpackBlue
     - id: SpaceCash1000
     - id: BeachBall

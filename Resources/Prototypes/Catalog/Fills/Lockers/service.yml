@@ -12,8 +12,8 @@
   id: FillLockerBooze
   table: !type:AllSelector
     children:
-    - id: ClothingOuterArmorBasicSlim
-    - id: WeaponShotgunDoubleBarreledRubber
+#    - id: ClothingOuterArmorBasicSlim  # Tiegon station PvE gamemode removal
+#    - id: WeaponShotgunDoubleBarreledRubber
     - id: DrinkShaker
     #- id: ClothingEyesHudBeer # Funky - Removing HUDs. TODO: Move this change to a partial when that's possible
     - id: HandLabeler
@@ -23,7 +23,7 @@
     - !type:AllSelector
       rolls: 2
       children:
-      - id: BoxBeanbag
+#      - id: BoxBeanbag  # Tiegon station PvE gamemode removal
       - id: RagItem
     - id: PlushieLizardJobBartender
       prob: 0.02

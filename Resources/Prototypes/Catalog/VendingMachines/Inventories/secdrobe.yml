@@ -18,8 +18,8 @@
     ClothingHandsGlovesColorWhite: 3
     ClothingHandsGlovesFingerless: 3
     ClothingHeadsetSecurity: 3
-    FuClothingOuterWinterSec: 2
-    ClothingOuterArmorBasic: 4
+#    FuClothingOuterWinterSec: 2
+#    ClothingOuterArmorBasic: 4 # Tiegon station PvE gamemode removal
     ClothingNeckScarfStripedRed: 3
     ClothingEyesBlindfold: 1
     ClothingShoesBootsCombat: 1

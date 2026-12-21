@@ -83,11 +83,12 @@
     containers:
       storagebase: !type:AllSelector
         children:
+        - id: MedicalPatchPrefilledAntiRad
+          amount: 2
         - id: SyringePhalanximine
         - id: RadAutoInjector
         - id: PillCanisterPotassiumIodide
         - id: PillCanisterHyronalin
-        - id: MedicalPatchPrefilledAntiRad
 
 - type: entity
   id: MedkitAdvancedFilled
