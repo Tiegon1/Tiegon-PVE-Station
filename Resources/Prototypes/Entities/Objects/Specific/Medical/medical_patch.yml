@@ -46,7 +46,7 @@
     - MedicalPatch
 
 - type: entity
-  parent: [BaseMedicalPatch, SolutionTiny] #solution size is now using the solution size parent instead of explicit values, this allows for easier container size updates
+  parent: [BaseMedicalPatch, SolutionPatch, SolutionTiny] #solution size is now using the solution size parent instead of explicit values, this allows for easier container size updates
   id: MedicalPatchBasic
   name: patch
   description: A chemical patch. Keep it on tightly. # Funky
@@ -66,6 +66,8 @@
     solution: patch
   - type: Spillable # only way empty the patch is wring it out and spill it on the floor
     solution: patch
+  - type: SolutionTransfer # allows us to fill the patches without the funky upgraded ChemMaster
+    canSend: false
   - type: MedicalPatch
     transferAmount: 2 # Funky
 
