@@ -1,6 +1,8 @@
-﻿using Content.Shared._Funkystation.SuitBreach.Components;
+using Content.Shared._Funkystation.SuitBreach.Components;
 using Content.Shared.Examine;
+using Content.Shared.Verbs;
 using Robust.Shared.Random;
+using Robust.Shared.Utility;
 
 namespace Content.Shared._Funkystation.SuitBreach.EntitySystems;
 
@@ -10,12 +12,14 @@ namespace Content.Shared._Funkystation.SuitBreach.EntitySystems;
 public abstract partial class SharedSuitBreachSystem : EntitySystem
 {
     [Dependency] private IRobustRandom _random = null!;
+    [Dependency] private ExamineSystemShared _examine = default!;
 
     public override void Initialize()
     {
         base.Initialize();
         SubscribeLocalEvent<SuitBreachedComponent, ExaminedEvent>(OnSuitExamined);
         SubscribeLocalEvent<SuitSealantCanisterComponent, ExaminedEvent>(OnCanisterExamined);
+        SubscribeLocalEvent<SuitBreachableComponent, GetVerbsEvent<ExamineVerb>>(OnBreachableVerbExamine);
     }
 
     /// <summary>
@@ -43,6 +47,20 @@ public abstract partial class SharedSuitBreachSystem : EntitySystem
         args.PushMarkup(ent.Comp.Charges > 0
             ? Loc.GetString("suit-breach-sealant-examine-charges", ("charges", ent.Comp.Charges))
             : Loc.GetString("suit-breach-sealant-examine-empty"));
+    }
+
+    private void OnBreachableVerbExamine(EntityUid uid, SuitBreachableComponent component, GetVerbsEvent<ExamineVerb> args)
+    {
+        if (!args.CanInteract || !args.CanAccess || component == null)
+            return;
+
+        var breachChancePercent = MathF.Round(component.BreachChance * 100f, 1);
+
+        var msg = new FormattedMessage();
+        msg.AddMarkupOrThrow(Loc.GetString("breach-chance-examine", ("breachChance", (int)breachChancePercent), ("breachMinDamage", (int)component.MinDamageToRoll)));
+
+        _examine.AddDetailedExamineVerb(args, component, msg, Loc.GetString("armor-examinable-verb-text"), "/Textures/Interface/VerbIcons/dot.svg.192dpi.png",
+            Loc.GetString("armor-examinable-verb-message"));
     }
 
     /// <summary>

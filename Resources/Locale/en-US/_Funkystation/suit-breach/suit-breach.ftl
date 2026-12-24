@@ -15,3 +15,5 @@ suit-breach-sabotage-success = You compromise the suit's seal.
 
 suit-breach-sealant-examine-charges = It has [color=green]{$charges}[/color] applications remaining.
 suit-breach-sealant-examine-empty = It is completely [color=gray]empty[/color].
+
+breach-chance-examine = This has a [color=yellow]{$breachChance}%[/color] chance to be breached when it takes more than [color=red]{$breachMinDamage}[/color] damage.
