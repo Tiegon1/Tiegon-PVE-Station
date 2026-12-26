@@ -13,7 +13,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
 - type: entity
-  parent: BaseHealingItem
+  parent: [BaseHealingItem, SolutionPatch]
   id: BaseMedicalPatch
   name: base patch
   description: A patch for applying medicine over time to patients.
@@ -46,7 +46,7 @@
     - MedicalPatch
 
 - type: entity
-  parent: [BaseMedicalPatch, SolutionPatch, SolutionTiny] #solution size is now using the solution size parent instead of explicit values, this allows for easier container size updates
+  parent: [BaseMedicalPatch, SolutionTiny] #solution size is now using the solution size parent instead of explicit values, this allows for easier container size updates
   id: MedicalPatchBasic
   name: patch
   description: A chemical patch. Keep it on tightly. # Funky
