@@ -28,12 +28,13 @@
     maxFillLevels: 5
     fillBaseName: GenericPatchSmall-
   - type: MedicalPatch
+    transferAmount: 0.5 # Funkychem
+    updateInterval: 1
     singleUse: true
   - type: RefillableSolution
     solution: patch
   - type: Spillable
     solution: patch
-    transferAmount: 0.5 # Funkychem
 
 - type: entity # Funkychem
   parent: MedicalPatchPrefilledBase
@@ -73,7 +74,7 @@
   - type: Label
     currentLabel: Prevents + Heals Rads
   - type: Solution
-    solutions:
+    solution:
       reagents:
         - ReagentId: Arithrazine
           Quantity: 10
