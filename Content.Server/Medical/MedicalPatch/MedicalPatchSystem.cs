@@ -8,20 +8,18 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
-using Content.Shared.Administration.Logs;
 using Content.Server.Medical.Components;
 using Content.Server.Popups;
-using Content.Shared.FixedPoint;
-using Content.Shared.Sticky;
-using Content.Shared.Sticky.Systems;
-using Content.Shared.Sticky.Components;
-using Robust.Shared.Timing;
-using Content.Shared.Chemistry.EntitySystems;
+using Content.Shared.Administration.Logs;
 using Content.Shared.Chemistry;
-using Content.Server.Polymorph.Systems;
+using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Database;
-using Content.Shared.Hands.Components;
+using Content.Shared.FixedPoint;
 using Content.Shared.Hands.EntitySystems;
+using Content.Shared.Sticky;
+using Content.Shared.Sticky.Components;
+using Content.Shared.Sticky.Systems;
+using Robust.Shared.Timing;
 
 namespace Content.Server.Medical;
 
@@ -58,7 +56,7 @@ public sealed partial class MedicalPatchSystem : EntitySystem
                 continue;
             if (stickycomp.StuckTo == null)
                 continue;
-            comp.NextUpdate += (comp.UpdateInterval);
+            comp.NextUpdate = _timing.CurTime + comp.UpdateInterval;
 
             Cycle(uid, comp);
         }
@@ -74,6 +72,8 @@ public sealed partial class MedicalPatchSystem : EntitySystem
     }
     public bool TryInject(EntityUid uid, MedicalPatchComponent component, FixedPoint2 transferAmount)
     {
+        //_popupSystem.PopupEntity(Loc.GetString(string.Format("DEBUG: Trying to inject {0}, next update is {1}", transferAmount, component.NextUpdate)), uid);
+
         if (!TryComp<StickyComponent>(uid, out var stickycomp))
             return false;
 
