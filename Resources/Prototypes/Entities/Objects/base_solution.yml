@@ -43,6 +43,14 @@
 - type: entity
   abstract: true
   parent: Solution
+  id: SolutionPatch
+  components:
+  - type: Solution
+    id: patch
+
+- type: entity
+  abstract: true
+  parent: Solution
   id: SolutionFood # Generally these should only ever be half full. That way they can be poisoned!
   components:
   - type: Solution
